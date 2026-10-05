@@ -1,0 +1,10 @@
+.container-fluid{
+    background-color: var(--gray-700);
+}
+.container{
+    max-width: 98rem;
+    margin: 1.6rem auto;
+}
+.content{
+    margin: 3.2rem; /* essa marcação é para centralizar o conteúdo da página */
+ }
